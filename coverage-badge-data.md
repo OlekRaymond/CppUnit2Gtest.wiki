@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"Coverage","message":"100%","color":"brightgreen","namedLogo":"github"}
+{"schemaVersion":1,"label":"Coverage","message":"94%","color":"brightgreen","namedLogo":"github"}
